@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SUGGI MANE | Hotel & Party Hall</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="loader-logo">SUGGI MANE</div>
+    </div>
+    <header id="header">
+        <div class="logo">SUGGI MANE<span>.</span></div>
+        <nav id="nav">
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#dishes">Dishes</a></li>
+                <li><a href="#making">Making</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#celebs">Celebrities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
+    </header>
+
+    <section id="hero"><video autoplay muted loop playsinline>
+            <source src="suggi.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div><canvas id="particles"></canvas>
+        <div class="hero-content"><span class="hero-sub">Taste · Tradition · Celebration</span>
+            <h1 class="hero-title">Suggi Mane <em>Hotel</em><br>& Party Hall</h1>
+            <p class="hero-text">Flavourful feasts, grand celebrations and warm hospitality under one roof.</p>
+            <a href="#dishes" class="btn">Explore Our Dishes</a>
+        </div>
+    </section>
+
+    <div class="ticker" role="region" aria-label="Current offer">
+        <div class="ticker-group">
+            <span class="ticker-item"><b>25% OFF</b> on Parcel Orders</span>
+            <span class="ticker-item">Every night 10 PM – 11 PM</span>
+            <span class="ticker-item">Takeaway only</span>
+            <span class="ticker-item"><b>25% OFF</b> on Parcel Orders</span>
+            <span class="ticker-item">Every night 10 PM – 11 PM</span>
+            <span class="ticker-item">Takeaway only</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-item"><b>25% OFF</b> on Parcel Orders</span>
+            <span class="ticker-item">Every night 10 PM – 11 PM</span>
+            <span class="ticker-item">Takeaway only</span>
+            <span class="ticker-item"><b>25% OFF</b> on Parcel Orders</span>
+            <span class="ticker-item">Every night 10 PM – 11 PM</span>
+            <span class="ticker-item">Takeaway only</span>
+        </div>
+    </div>
+
+    <section id="dishes">
+        <div class="section-head reveal"><span>Our Menu</span>
+            <h2>Dishes Gallery</h2>
+        </div>
+        <div class="dtabs" id="dTabs"></div>
+        <div class="drow" id="dRow"></div>
+        <div class="drow-nav">
+            <button class="arrow" id="dPrev" aria-label="Scroll cards left">&#8249;</button>
+            <button class="arrow" id="dNext" aria-label="Scroll cards right">&#8250;</button>
+        </div>
+    </section>
+
+    <section id="making">
+        <div class="section-head reveal light"><span>Behind the Kitchen</span>
+            <h2>Making of Our Food</h2>
+        </div>
+        <div class="steps">
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V1.mp4" type="video/mp4">
+                </video>
+                <h3>Slow-Cooked Goodness</h3>
+                <p>Tender pieces of meat simmered with aromatic spices, bringing out rich flavours in every bite.</p>
+            </div>
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V2.mp4" type="video/mp4">
+                </video>
+                <h3>Golden & Crispy Delights</h3>
+                <p>Perfectly fried to golden perfection, delivering a satisfying crunch with every delicious bite.</p>
+            </div>
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V3.mp4" type="video/mp4">
+                </video>
+                <h3>Traditional Biryani Experience</h3>
+                <p>Fragrant rice layered with authentic spices and tender chicken, served with a touch of tradition.</p>
+            </div>
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V4.mp4" type="video/mp4">
+                </video>
+                <h3>Authentic Homestyle Curries</h3>
+                <p>Rich, flavourful gravies prepared with traditional spices to bring you the warmth of homemade
+                    cooking.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="section-head reveal"><span>What We Offer</span>
+            <h2>Our Services</h2>
+        </div>
+        <div class="services">
+            <div class="card reveal">
+                <div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+                        <path pathLength="1" d="M4 38h40M8 38a16 16 0 0 1 32 0M24 22v-5M21 17h6" />
+                    </svg></div>
+                <h3>Hotel Dining</h3>
+                <p>Family dining with a rich menu.</p>
+            </div>
+            <div class="card reveal">
+                <div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+                        <circle pathLength="1" cx="17" cy="31" r="10" />
+                        <circle pathLength="1" cx="31" cy="31" r="10" />
+                        <path pathLength="1" d="M13 15l4-6 4 6-4 5z" />
+                    </svg></div>
+                <h3>Celebrations</h3>
+                <p>Spacious party hall with full decor.</p>
+            </div>
+            <div class="card reveal">
+                <div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+                        <path pathLength="1"
+                            d="M24 38c-8-4-12-12-10-20 6 2 9 8 10 20zM24 38c8-4 12-12 10-20-6 2-9 8-10 20zM24 38c-4-8-4-16 0-24 4 8 4 16 0 24zM24 38v7" />
+                    </svg></div>
+                <h3>Decor &amp; Music</h3>
+                <p>Flowers, lights and entertainment.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="making">
+        <div class="section-head reveal light"><span>The Ambience</span>
+            <h2>Our Environment</h2>
+        </div>
+        <div class="steps">
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V5.mp4" type="video/mp4">
+                </video>
+                <h3>A Warm Welcome</h3>
+                <p>A rustic wooden entrance with wagon wheels, greenery and traditional charm, welcoming you to Suggi
+                    Mane.</p>
+            </div>
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V6.mp4" type="video/mp4">
+                </video>
+                <h3>Rustic Village Charm</h3>
+                <p>Dried gourds, hanging flowers and handpainted village art give our dining space its earthy, homely
+                    character.</p>
+            </div>
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V7.mp4" type="video/mp4">
+                </video>
+                <h3>Celebration and Party Hall</h3>
+                <p>Warm lights, floral decor and a green wall create a relaxed setting for family meals and
+                    get-togethers.</p>
+            </div>
+            <div class="step tilt reveal" style="overflow:hidden; position:relative;">
+                <i></i>
+                <video autoplay muted loop playsinline preload="metadata"
+                    style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
+                    <source src="Making/V8.mp4" type="video/mp4">
+                </video>
+                <h3>Spacious Dining Hall</h3>
+                <p>A bright, comfortable hall with plenty of seating for friends, families and group celebrations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="celebs">
+        <div class="section-head reveal"><span>Honoured Guests</span>
+            <h2>Celebrities Who Visited</h2>
+        </div>
+        <div class="celebs">
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/Harate.PNG" alt="Prof. Krishne Gowda" loading="lazy">
+                        <h4>Prof. Krishne Gowda</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/Kitti.PNG" alt="Mr Tsunami Kitty" loading="lazy">
+                        <h4>Mr Tsunami Kitty</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/M%20ramesh.PNG" alt="Mr Mandya Ramesh" loading="lazy">
+                        <h4>Mr Mandya Ramesh</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/Jyothi.jpeg" alt="Mr Jyothi Raj" loading="lazy">
+                        <h4>Mr Jyothi Raj</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/Prakash.PNG" alt="Mr Prakash Raj" loading="lazy">
+                        <h4>Mr Prakash Raj</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/prema.PNG" alt="Mr Neravanda Aiyappa" loading="lazy">
+                        <h4>Mr Neravanda Aiyappa</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/S%20raj.PNG" alt="Mr Sundhar Raj" loading="lazy">
+                        <h4>Mr Sundhar Raj</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+            <div class="flip reveal">
+                <div class="flip-in">
+                    <div class="front"><img src="Images/Villain.PNG" alt="Mr Ravi Chethan" loading="lazy">
+                        <h4>Mr Ravi Chethan</h4>
+                    </div>
+                    <div class="back"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-head reveal">
+            <span>Get In Touch</span>
+            <h2>Reserve Your Date</h2>
+        </div>
+        <div class="contact-wrap">
+            <div class="reveal">
+                <iframe
+                    src="https://maps.google.com/maps?q=Hotel+Uncle+Lobo's+-+Suggi+Mane@12.3067628,76.6150124&z=16&output=embed"
+                    width="100%" height="300" style="border:0; display:block; margin-bottom:20px;" allowfullscreen=""
+                    loading="lazy" title="Suggi Mane location" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <p>📞 +91 82125 98980 / +91 97251 02919</p>
+                <p>✉️ hello@suggimane.com</p>
+                <p>🕒 Monday – Sunday, 10:30 AM – 11:30 PM</p>
+            </div>
+
+            <form class="reveal" id="enquiry" novalidate>
+                <input name="name" placeholder="Your Name" required>
+                <input name="phone" type="tel" placeholder="Phone" required pattern="[0-9+ \(\)\-]{8,15}">
+                <input name="email" type="email" placeholder="Email (optional)">
+                <input name="event_date" id="eventDate" type="date" aria-label="Event date (from tomorrow onwards)"
+                    required>
+                <textarea name="message" placeholder="Tell us about your event (type of event, number of guests)..."
+                    required></textarea>
+                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+                <button class="btn solid" id="sendBtn" type="submit">Send Inquiry on WhatsApp</button>
+                <p id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-text">&copy; 2026 <span>SUGGI MANE</span> Hotel &amp; Party Hall. All rights reserved.</div>
+        <div class="social-row">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/suggi_hatti_village?cnvx=MXFldnQyN2tjMGkzOQ%3D%3D&utm_source=qr"
+                aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
+    <div class="lightbox" id="lightbox"><span id="lbClose">&times;</span><img id="lbImg" alt=""></div>
+    <div id="backTop">↑</div>
+    <script src="main.js"></script>
+    <script src="dishes.js"></script>
+    <script src="lazyvideo.js"></script>
+</body>
+
+</html>
