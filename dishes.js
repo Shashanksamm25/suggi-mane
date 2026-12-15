@@ -4,7 +4,7 @@ const MENU = {
 
   "Main Menu": {
     "Chicken Main": [["Grand Non-Veg Special Thali", "Dishes/Cthali.jpg"], ["Chicken Curry", "Dishes/CFry.jpg"]],
-    "Mutton Main": [["Meat Thali, Soup & Fry", "Dishes/MThali.jpg"], ["Mutton Keema Balls", "Dishes/Mball.jpg"]],
+    "Mutton Main": [["Meat Thali, Soup & Fry", "Dishes/Mthali.jpg"], ["Mutton Keema Balls", "Dishes/Mball.jpg"]],
     "Veg Main": [["Paneer 90 Dry", "Dishes/Paneer.png"], ["Mashroom Paper Dry", "Dishes/Mashroom.jpg"]],
     "Egg Main": [["Egg Curry", "Dishes/Ecurry.jpg"]]
 
