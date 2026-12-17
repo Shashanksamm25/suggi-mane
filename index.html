@@ -10,6 +10,11 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500&family=Montserrat:wght@300;400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <style>
+        .reveal {
+            transition: opacity .4s, transform .4s
+        }
+    </style>
 </head>
 
 <body>
@@ -30,7 +35,6 @@
         </nav>
         <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
     </header>
-
     <section id="hero"><video autoplay muted loop playsinline>
             <source src="suggi.mp4" type="video/mp4">
         </video>
@@ -41,7 +45,6 @@
             <a href="#dishes" class="btn">Explore Our Dishes</a>
         </div>
     </section>
-
     <div class="ticker" role="region" aria-label="Current offer">
         <div class="ticker-group">
             <span class="ticker-item"><b>25% OFF</b> on Parcel Orders</span>
@@ -60,7 +63,6 @@
             <span class="ticker-item">Takeaway only</span>
         </div>
     </div>
-
     <section id="dishes">
         <div class="section-head reveal"><span>Our Menu</span>
             <h2>Dishes Gallery</h2>
@@ -72,7 +74,6 @@
             <button class="arrow" id="dNext" aria-label="Scroll cards right">&#8250;</button>
         </div>
     </section>
-
     <section id="making">
         <div class="section-head reveal light"><span>Behind the Kitchen</span>
             <h2>Making of Our Food</h2>
@@ -80,7 +81,7 @@
         <div class="steps">
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V1.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V1.mp4" type="video/mp4">
                 </video>
@@ -89,7 +90,7 @@
             </div>
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V2.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V2.mp4" type="video/mp4">
                 </video>
@@ -98,7 +99,7 @@
             </div>
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V3.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V3.mp4" type="video/mp4">
                 </video>
@@ -107,7 +108,7 @@
             </div>
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V4.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V4.mp4" type="video/mp4">
                 </video>
@@ -117,7 +118,6 @@
             </div>
         </div>
     </section>
-
     <section id="services">
         <div class="section-head reveal"><span>What We Offer</span>
             <h2>Our Services</h2>
@@ -149,7 +149,6 @@
             </div>
         </div>
     </section>
-
     <section id="making">
         <div class="section-head reveal light"><span>The Ambience</span>
             <h2>Our Environment</h2>
@@ -157,7 +156,7 @@
         <div class="steps">
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V5.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V5.mp4" type="video/mp4">
                 </video>
@@ -167,7 +166,7 @@
             </div>
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V6.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V6.mp4" type="video/mp4">
                 </video>
@@ -177,7 +176,7 @@
             </div>
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V7.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V7.mp4" type="video/mp4">
                 </video>
@@ -187,7 +186,7 @@
             </div>
             <div class="step tilt reveal" style="overflow:hidden; position:relative;">
                 <i></i>
-                <video autoplay muted loop playsinline preload="metadata"
+                <video muted loop playsinline preload="none" poster="Making/V8.jpg"
                     style="width:100%; height:225px; display:block; object-fit:cover; object-position:center; margin:0; padding:0; border:0;">
                     <source src="Making/V8.mp4" type="video/mp4">
                 </video>
@@ -196,7 +195,6 @@
             </div>
         </div>
     </section>
-
     <section id="celebs">
         <div class="section-head reveal"><span>Honoured Guests</span>
             <h2>Celebrities Who Visited</h2>
@@ -268,10 +266,8 @@
             </div>
         </div>
     </section>
-
     <section id="contact">
-        <div class="section-head reveal">
-            <span>Get In Touch</span>
+        <div class="section-head reveal"><span>Get In Touch</span>
             <h2>Reserve Your Date</h2>
         </div>
         <div class="contact-wrap">
@@ -284,7 +280,6 @@
                 <p>✉️ suggimane8247@gmail.com</p>
                 <p>🕒 Monday – Sunday, 10:30 AM – 11:30 PM</p>
             </div>
-
             <form class="reveal" id="enquiry" novalidate>
                 <input name="name" placeholder="Your Name" required>
                 <input name="phone" type="tel" placeholder="Phone" required pattern="[0-9+ \(\)\-]{8,15}">
@@ -299,7 +294,6 @@
             </form>
         </div>
     </section>
-
     <footer>
         <div class="footer-text">&copy; 2026 <span>SUGGI MANE</span> Hotel &amp; Party Hall. All rights reserved.</div>
         <div class="social-row">

@@ -1,20 +1,12 @@
 "use strict";
-// Play each card video only while it is on screen; pause it otherwise.
+// Load and play each card video only when it is near the screen.
 (() => {
-  const vids = document.querySelectorAll(".step video");
-  vids.forEach(v => {
-    v.muted = true;
-    const src = (v.querySelector("source") || {}).src;
-    if (src) {                                   // use V5.jpg etc. as poster if it exists
-      const url = src.replace(/\.\w+$/, ".jpg"), img = new Image();
-      img.onload = () => { v.poster = url; };
-      img.src = url;
-    }
-  });
   const io = new IntersectionObserver(entries => entries.forEach(e => {
-    const v = e.target;
-    if (e.isIntersecting) v.play().catch(() => {});
-    else v.pause();
-  }), { rootMargin: "150px", threshold: 0.1 });
-  vids.forEach(v => io.observe(v));
+    if (e.isIntersecting) e.target.play().catch(() => { });
+    else e.target.pause();
+  }), { rootMargin: "300px 0px" });
+  document.querySelectorAll(".step video").forEach(v => {
+    v.muted = true;
+    io.observe(v);
+  });
 })();

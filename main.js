@@ -9,7 +9,7 @@ window.addEventListener("load", () => setTimeout(() => $("#loader").classList.ad
 window.addEventListener("scroll", () => {
     $("#header").classList.toggle("scrolled", scrollY > 60);
     $("#backTop").classList.toggle("show", scrollY > 500);
-});
+}, { passive: true });
 $("#backTop").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
 
 // Mobile menu
@@ -24,27 +24,8 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
         setTimeout(() => (el.style.transitionDelay = "0s"), 1500);
         io.unobserve(e.target);
     }
-}), { threshold: 0.15 });
+}), { rootMargin: "0px 0px 200px 0px" });
 $$(".reveal").forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 0.12}s`; io.observe(el); });
-
-// Counters (safe even if the stats section is removed)
-let counted = false;
-const statsEl = $("#stats");
-const statsObserver = new IntersectionObserver(([e]) => {
-    if (!e.isIntersecting || counted) return;
-    counted = true;
-    $$(".counter").forEach(c => {
-        const target = Number(c.dataset.t);
-        let n = 0;
-        const tick = () => {
-            n += Math.max(1, target / 60);
-            c.textContent = String(Math.min(target, Math.ceil(n)));
-            if (n < target) requestAnimationFrame(tick);
-        };
-        tick();
-    });
-}, { threshold: 0.5 });
-if (statsEl) statsObserver.observe(statsEl);
 
 // Assist widget (only runs if it exists in the HTML)
 const assist = $("#assist"), assistBtn = $("#assistBtn");
@@ -59,7 +40,7 @@ if (assist && assistBtn) {
 }
 
 // Lightbox
-const lb = $("#lightbox"), lbImg = $("#lbImg");
+const lb = $("#lightbox");
 lb.onclick = () => lb.classList.remove("active");
 
 // 3D tilt cards
@@ -72,10 +53,7 @@ $$(".tilt").forEach(card => {
     card.addEventListener("mouseleave", () => (card.style.transform = ""));
 });
 
-// ---------------------------------------------------------------
-// Enquiry form -> manager's WhatsApp
-// Number format: country code + number, digits only
-// ---------------------------------------------------------------
+// Enquiry form -> manager's WhatsApp (country code + number, digits only)
 const MANAGER_WHATSAPP = "919448654164";
 
 const form = $("#enquiry"), statusEl = $("#formStatus");
@@ -102,7 +80,6 @@ form.addEventListener("submit", (e) => {
         form.reportValidity();
         return;
     }
-    // Extra guard in case a past/today date was typed manually
     if (dateInput.value < todayISO()) {
         showStatus("err", "Please choose an event date from today onwards.");
         dateInput.focus();
@@ -135,7 +112,7 @@ form.addEventListener("submit", (e) => {
     else window.location.href = url; // popup blocked
 });
 
-// Hero gold particles (only runs if the canvas exists)
+// Hero gold particles (drawn only while the hero is on screen)
 const cv = $("#particles");
 if (cv) {
     const ctx = cv.getContext("2d");
@@ -150,7 +127,11 @@ if (cv) {
             r: Math.random() * 2.5 + 1, a: Math.random() * 6
         });
     }
+    let heroVisible = true;
+    new IntersectionObserver(([e]) => (heroVisible = e.isIntersecting)).observe(cv);
     (function loop() {
+        requestAnimationFrame(loop);
+        if (!heroVisible) return;
         ctx.clearRect(0, 0, cv.width, cv.height);
         for (const p of ps) {
             p.x += p.vx;
@@ -164,6 +145,5 @@ if (cv) {
             ctx.arc(p.x, p.y, p.r, 0, 6.283);
             ctx.fill();
         }
-        requestAnimationFrame(loop);
     })();
 }
